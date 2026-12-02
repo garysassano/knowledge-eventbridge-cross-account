@@ -1,5 +1,8 @@
 # Knowledge: EventBridge Cross-Account
 
+> [!IMPORTANT]
+> This repository has been consolidated into [garysassano/knowledge-aws](https://github.com/garysassano/knowledge-aws) under [topics/eventbridge-cross-account/](https://github.com/garysassano/knowledge-aws/tree/main/topics/eventbridge-cross-account) and archived. All future updates and daily AWS announcement tracking happen there.
+
 Last updated: 2026-10-01
 
 Agent-oriented reference notes for overlapping EventBridge cross-account / cross-region event delivery options and the announcements behind them. Maintenance rules for agents are in [AGENTS.md](AGENTS.md).
